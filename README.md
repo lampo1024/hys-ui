@@ -1,10 +1,10 @@
 # HYS UI
 
-[![观看 HYS UI 宣传片，32 秒体验 Cron 时区预览、电子表格公式联算、甘特图冲突预览与 JSON 精确查询](docs/assets/readme/hys-ui.webp)](https://lampo1024.github.io/hys-ui/hys-ui.mp4)
+[![观看 HYS UI 宣传片，50 秒体验咖啡下单、门店分组、销售占比、甘特图、拖拽排序与主题切换](docs/assets/readme/hys-ui-cafe.webp)](https://lampo1024.github.io/hys-ui/hys-ui-cafe.mp4)
 
 HYS UI 是面向管理后台和业务工作台的 Vue 3 组件库。用它可以搭建筛选表单、数据列表和审批界面，也可以在同一个应用中嵌入带公式和 Excel 文件交换的电子表格、支持依赖调整的甘特图，以及 Markdown 和 JSON 编辑器。组件支持 ESM 按需导入、TypeScript 类型提示和主题定制。
 
-[观看宣传片（32 秒）](https://lampo1024.github.io/hys-ui/hys-ui.mp4) · [在线文档与交互示例](https://lampo1024.github.io/hys-ui/) · [快速开始](#快速开始) · [高级能力](#高级能力) · [表格选型](#数据表格怎么选)
+[观看宣传片（50 秒）](https://lampo1024.github.io/hys-ui/hys-ui-cafe.mp4) · [在线文档与交互示例](https://lampo1024.github.io/hys-ui/) · [快速开始](#快速开始) · [高级能力](#高级能力) · [表格选型](#数据表格怎么选)
 
 `0.14.0` 为 CronEditor 增加 Unix 和 Quartz 可视化配置、草稿预览与时区调度预览，并修复 JsonEditor 源码区的焦点边框。[npm](https://www.npmjs.com/package/hys-ui) · [更新记录](packages/ui/CHANGELOG.md)
 
@@ -16,11 +16,21 @@ HYS UI 是面向管理后台和业务工作台的 Vue 3 组件库。用它可以
 
 ![预算工作簿按小计降序排列，公式栏显示 D5 的 SUM 公式，底部可切换工作表](docs/assets/readme/spreadsheet-workbook.png)
 
-### 甘特图 · 排期与依赖
+### 甘特图 · 调整排期，预览依赖冲突
 
-沿时间轴调整任务日期，从连线查看前置依赖。新增或调整依赖后可撤销。[试用甘特图](https://lampo1024.github.io/hys-ui/components/hys-gantt/#scene-history)
+采购到 3 月 6 日才结束，门店试做原定 7 日开始。把试做任务提前一天，甘特图会在拖动时提示冲突。松手后，两项任务和依赖连线会一起高亮。按 `Ctrl + Z` 即可恢复原排期。
 
-![甘特图展示需求确认、接口开发、联调验收和发布上线的进度及前置依赖连线](docs/assets/readme/gantt-dependencies.png)
+拖动任务条可以平移排期，拖动边缘可以调整工期。前置任务变了，还能直接重连依赖。[试用冲突预览](https://lampo1024.github.io/hys-ui/components/hys-gantt/#scene-conflictpreview) · [试用依赖重连](https://lampo1024.github.io/hys-ui/components/hys-gantt/#scene-reconnecting)
+
+![甘特图中试做与采购在 3 月 6 日重叠，随后撤销调整](docs/assets/readme/hys-gantt.webp)
+
+### 拖拽排序 · 从常规菜单移到本周推荐
+
+拖住海盐拿铁左侧的手柄，把它从第 3 位移到第 1 位。再拖进「本周推荐」，两栏的商品数量随即更新。
+
+也可以选中多项一起移动，或用 `Alt + ↑` / `Alt + ↓` 调整顺序。接入异步保存后，提交失败可以回滚。[试用跨列表拖放](https://lampo1024.github.io/hys-ui/components/hys-sortable-list/#scene-board) · [试用保存与回滚](https://lampo1024.github.io/hys-ui/components/hys-sortable-list/#scene-history)
+
+![拖动海盐拿铁调整顺序，再移动到本周推荐的第一位](docs/assets/readme/hys-sortable.webp)
 
 ### JSON 编辑器 · 精确查询
 
