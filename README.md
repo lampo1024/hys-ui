@@ -1,10 +1,10 @@
 # HYS UI
 
-[![观看 HYS UI 宣传片，50 秒体验咖啡下单、门店分组、销售占比、甘特图、拖拽排序与主题切换](docs/assets/readme/hys-ui-cafe.webp)](https://lampo1024.github.io/hys-ui/hys-ui-cafe.mp4)
+[![观看 HYS UI 宣传片，32 秒体验 Cron 时区预览、电子表格公式联算、甘特图冲突预览与 JSON 精确查询](docs/assets/readme/hys-ui.webp)](https://lampo1024.github.io/hys-ui/hys-ui.mp4)
 
 HYS UI 是面向管理后台和业务工作台的 Vue 3 组件库。用它可以搭建筛选表单、数据列表和审批界面，也可以在同一个应用中嵌入带公式和 Excel 文件交换的电子表格、支持依赖调整的甘特图，以及 Markdown 和 JSON 编辑器。组件支持 ESM 按需导入、TypeScript 类型提示和主题定制。
 
-[观看宣传片（50 秒）](https://lampo1024.github.io/hys-ui/hys-ui-cafe.mp4) · [在线文档与交互示例](https://lampo1024.github.io/hys-ui/) · [快速开始](#快速开始) · [高级能力](#高级能力) · [表格选型](#数据表格怎么选)
+[观看宣传片（32 秒）](https://lampo1024.github.io/hys-ui/hys-ui.mp4) · [在线文档与交互示例](https://lampo1024.github.io/hys-ui/) · [快速开始](#快速开始) · [高级能力](#高级能力) · [表格选型](#数据表格怎么选)
 
 `0.14.0` 为 CronEditor 增加 Unix 和 Quartz 可视化配置、草稿预览与时区调度预览，并修复 JsonEditor 源码区的焦点边框。[npm](https://www.npmjs.com/package/hys-ui) · [更新记录](packages/ui/CHANGELOG.md)
 
